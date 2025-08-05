@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.con {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.calc {
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  padding: 30px;
+  background-color: rgba(179, 179, 179, 0.295);
+  border-radius: 60px;
+  box-shadow: 35px 35px 35px #0000003d, -5px -5px 35px rgba(0, 0, 0, 0.03),
+    -10px -10px 50px #ffffff inset, 10px 10px 30px #00000027 inset;
+  border: 13px white solid;
+}
+.calc form input {
+  opacity: 0.6;
+  border: 4px solid rgb(255, 255, 255);
+  outline: 0;
+  width: 75px;
+  height: 75px;
+  border-radius: 50px;
+  box-shadow: -4px -4px 15px rgba(250, 250, 250, 0.932),
+    4px 4px 15px rgba(0, 5, 22, 0.3);
+  margin: 15px;
+  font-size: 29px;
+  cursor: pointer;
+  transition: 0.3s ease-in-out;
+}
+input.add {
+  color: rgb(255, 255, 255);
+  background-color: rgba(80, 150, 255, 0.603);
+}
+form .display {
+  display: flex;
+  justify-content: flex-end;
+  margin: 20px 0;
+}
+form .display input {
+  height: 90px;
+  padding: 20px 40px;
+  text-align: right;
+  flex: 1;
+  font-size: 45px;
+  background-color: rgba(80, 150, 255, 0.403);
+  color: white;
+}
+form .display input::placeholder {
+  color: rgba(255, 255, 255, 0.945);
+}
+.calc form input:active {
+  transform: scale(0.9);
+}
+
